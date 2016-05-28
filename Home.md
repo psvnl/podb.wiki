@@ -16,3 +16,8 @@ On a personal note, POdB is the application that I used to learn about PyQt, SQL
 - Supports SQLite and MySQL databases
 - Configurable currency symbol, currency decimal places, tax name, tax rate and company logo
 
+## Running POdB
+
+### Running in a development environment
+
+### Running from a distribution
