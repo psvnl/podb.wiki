@@ -18,9 +18,17 @@ On a personal note, POdB is the application that I used to learn about PyQt, SQL
 
 ## Running POdB
 
+POdB is written in Python. In addition to Python's standard libraries, POdB makes use of the following libraries:
+- [PyQt](https://riverbankcomputing.com/software/pyqt/intro)
+- [SQL Alchemy](http://www.sqlalchemy.org/)
+- [Reportlab](http://www.reportlab.com/)
+
+I used an [Anaconda](https://www.continuum.io/downloads) distribution, version 3.14.1, to develop POdB. It includes all of the required libraries.
+
 ### Running in a development environment
 
-I used Anaconda distribution version 3.14.1. 
-Download the source code and run the main.py module. 
+I use Eclipse and PyDev. To run in a development environment such as this, or from the command prompt, simply run the main.py module.
 
 ### Running from a distribution
+
+I was able to build a single-folder distribution using [PyInstaller](http://www.pyinstaller.org/).
