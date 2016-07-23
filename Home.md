@@ -8,6 +8,8 @@ POdB is an application for managing purchase orders. It is targeted at small bus
 
 On a personal note, POdB is the application that I used to learn about PyQt, SQL Alchemy, and Reportlab.
 
+Have a look at some [[https://github.com/psvnl/podb/wiki/Screenshots][screenshots]].
+
 ## Features
 
 - Provides a standard form for filling in a purchase order
