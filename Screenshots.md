@@ -36,8 +36,16 @@ A standard format is used for the PO PDF. When you configure the POdB applicatio
 
 # Configure the Application Using a Wizard
 
+The database is configured using the configuration wizard. The POdB application allows you to choose either a MySQL database or a SQLite database. When using a SQLite database, only the database filename needs to be specified. When using a MySQL database, additional parameters are required to connect to the (remote) database. Once the connection to the database has been successfully tested, you can proceed to the next page of the wizard.
+
 [[https://github.com/psvnl/podb/blob/master/screenshots/configwizardp1.jpg]]
+
+You specify permanent settings in the second mage of the wizard.
 
 [[https://github.com/psvnl/podb/blob/master/screenshots/configwizardp2.jpg]]
 
+You specify company details in the third page of the wizard. These settings may be changed later.
+
 [[https://github.com/psvnl/podb/blob/master/screenshots/configwizardp3.jpg]]
+
+In the final page of the wizard, the default payment terms and PO status can be defined. Also, the tax rate is specified.
