@@ -40,7 +40,7 @@ The database is configured using the configuration wizard. The POdB application 
 
 [[https://github.com/psvnl/podb/blob/master/screenshots/configwizardp1.jpg]]
 
-You specify permanent settings in the second mage of the wizard.
+You specify permanent settings in the second page of the wizard.
 
 [[https://github.com/psvnl/podb/blob/master/screenshots/configwizardp2.jpg]]
 
