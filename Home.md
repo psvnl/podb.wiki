@@ -35,7 +35,7 @@ I was able to build a single-folder distribution using [PyInstaller](http://www.
 
 ### Patch to Reportlab library
 
-I had to make the following change to the Anaconda3\Lib\site-packages\reportlab\lib\utils.py module in order to get the PyInstaller build to work:
+I had to make the following change to the `Anaconda3\Lib\site-packages\reportlab\lib\utils.py` module in order to get the PyInstaller build to work:
 
 Change the return statement of function rl_isdir on line 690 from:
 
@@ -52,6 +52,14 @@ except AttributeError:
      return False
 ```
 
-This modification is described [here](http://stackoverflow.com/questions/35691320/issues-with-pyinstaller-and-reportlab)
+This modification is described [here](http://stackoverflow.com/questions/35691320/issues-with-pyinstaller-and-reportlab).
+
+### Creating the distribution
+
+Once the patch has been applied to the Reportlab library, creating the distribution is as easy as running the following command at the command prompt in the folder where your code is:
+
+`pyinstaller POdB.spec`
+
+Note that the committed spec file has the code at `C:\Projects\podb`. You should change this to match the path to your code, or create your own spec file as per the Pyinstaller documentation.
 
 The PyInstaller spec file is committed with the code (POdB.spec). Therefore, creating the single folder distribution is as easy as running the following command 
