@@ -63,3 +63,7 @@ Once the patch has been applied to the Reportlab library, creating the distribut
 Note that the committed spec file has the code at `C:\Projects\podb`. You should change this to match the path to your code, or create your own spec file as per the Pyinstaller documentation.
 
 The PyInstaller spec file is committed with the code (POdB.spec). Therefore, creating the single folder distribution is as easy as running the following command 
+
+### Running the code
+
+PyInstaller will create a folder called `dist`, inside of which will be a folder called `POdB`. Here you will find the executable to run - `POdB.exe`.
