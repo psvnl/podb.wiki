@@ -31,4 +31,23 @@ I use Eclipse and PyDev. To run in a development environment such as this, or fr
 
 ## Running from a distribution
 
-I was able to build a single-folder distribution using [PyInstaller](http://www.pyinstaller.org/).
+I was able to build a single-folder distribution using [PyInstaller](http://www.pyinstaller.org/). However, this required a small change to the Reportlab library.
+
+### Patch to Reportlab library
+
+I had to make the following change to the Anaconda3\Lib\site-packages\reportlab\lib\utils.py module in order to get the PyInstaller build to work:
+
+Change the return statement of function rl_isdir on line 690 from:
+
+return len(list(filter(lambda x,pn=pn: x.startswith(pn),list(__loader__._files.keys()))))>0
+
+to:
+
+try:
+     return len(list(filter(lambda x,pn=pn: x.startswith(pn),list(__loader__._files.keys()))))>0
+except AttributeError:
+     return False
+
+This modification is described [here](http://stackoverflow.com/questions/35691320/issues-with-pyinstaller-and-reportlab)
+
+The PyInstaller spec file is committed with the code (POdB.spec). Therefore, creating the single folder distribution is as easy as running the following command 
