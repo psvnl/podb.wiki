@@ -43,10 +43,10 @@ Change the return statement of function rl_isdir on line 690 from:
 
 to:
 
-`try:
-     return len(list(filter(lambda x,pn=pn: x.startswith(pn),list(__loader__._files.keys()))))>0
-except AttributeError:
-     return False`
+`try:`
+`     return len(list(filter(lambda x,pn=pn: x.startswith(pn),list(__loader__._files.keys()))))>0`
+`except AttributeError:`
+`     return False`
 
 This modification is described [here](http://stackoverflow.com/questions/35691320/issues-with-pyinstaller-and-reportlab)
 
