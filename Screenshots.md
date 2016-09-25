@@ -1,4 +1,4 @@
-# Create a Purchase Order in the Main Window
+# Create a purchase order in the main window
 
 In the main window you can create a new purchase order (PO) or open an existing one. 
 * The PO is automatically assigned a unique order number, using a prefix that has been previously configured. 
@@ -10,31 +10,31 @@ In the main window you can create a new purchase order (PO) or open an existing 
 
 [[https://github.com/psvnl/podb/blob/master/screenshots/mainwindow.jpg]]
 
-# Set Up Projects
+# Set up projects
 
 The projects dialog allows you to define a number of projects that may be referenced in you POs. A project has a code and a description. You can later use the project code to filter data when you produce reports.
 
 [[https://github.com/psvnl/podb/blob/master/screenshots/projectsdialog.jpg]]
 
-# Set Up Suppliers
+# Set up suppliers
 
 The suppliers dialog allows you to set up the details of your suppliers.
 
 [[https://github.com/psvnl/podb/blob/master/screenshots/suppliersdialog.jpg]]
 
-# Set Up Products per Supplier
+# Set up products per supplier
 
 The products dialog allows you to set up the details of the products supplied by a certain supplier. Although a "Current Price" and "Current Discount" are defined in the products table, and are used to initialise the price and discount in the main window when a product is added to the PO, the price and discount may be overwritten in the main window. In other words, they are stored with the PO.
 
 [[https://github.com/psvnl/podb/blob/master/screenshots/productsdialog.jpg]]
 
-# Generate the Purchase Order as a PDF
+# Generate the purchase order as a PDF
 
 A standard format is used for the PO PDF. When you configure the POdB application using the configuration wizard (see below), you specify your company's name, contact details, PO signatory, a company logo picture file for the top left corner (optional), and a signature picture file (optional). 
 
 [[https://github.com/psvnl/podb/blob/master/screenshots/samplereport.jpg]]
 
-# Configure the Application Using a Wizard
+# Configure the application using a wizard
 
 The database is configured using the configuration wizard. The POdB application allows you to choose either a MySQL database or a SQLite database. When using a SQLite database, only the database filename needs to be specified. When using a MySQL database, additional parameters are required to connect to the (remote) database. Once the connection to the database has been successfully tested, you can proceed to the next page of the wizard.
 
