@@ -8,7 +8,8 @@ The structure of the POdB database is illustrated in Figure 1.
 ## Notes on the database structure
 
 1. Figure 1 indicates the modules in which the tables are defined, i.e.:
-* [[https://github.com/psvnl/podb/blob/master/userconfig.py]]
+
+* [[userconfig.py][https://github.com/psvnl/podb/blob/master/userconfig.py]]
 
 2. The types of the table fields in Figure 1 are SQL Alchemy types and not the underlying database's types. Refer to the SQL Alchemy documentation to understand what database type SQL Alchemy will choose to use.
 
