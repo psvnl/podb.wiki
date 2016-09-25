@@ -6,12 +6,14 @@ Table 1 groups the modules of the POdB application into functional groups. These
 | Group | Description | Modules |
 | ----- | ----------- | ------- |
 | Configuration | These modules manage the configuration of the POdB application, i.e., application settings. | [appconfig.py](https://github.com/psvnl/podb/blob/master/appconfig.py)<br/>[userconfigmodel.py](https://github.com/psvnl/podb/blob/master/userconfigmodel.py) |
-| Database structure | These modules define the structure of the database tables and the relationships between them. | [appconfig.py](https://github.com/psvnl/podb/blob/master/appconfig.py) |
-| Main window |  |  |
-| Dialogs |  |  |
-| Data models |  |  |
+| Database structure | These modules define the structure of the database tables and the relationships between them. | [product.py](https://github.com/psvnl/podb/blob/master/product.py)<br/>[project.py](https://github.com/psvnl/podb/blob/master/project.py)<br/>[purchaseorder.py](https://github.com/psvnl/podb/blob/master/purchaseorder.py)<br/> |
+| Main window |  | [main.py](https://github.com/psvnl/podb/blob/master/main.py)<br/>[mainwindow.py](https://github.com/psvnl/podb/blob/master/mainwindow.py)<br/> |
+| Dialogs |  | [productsdialog.py](https://github.com/psvnl/podb/blob/master/productsdialog.py)<br/>[projectsdialog.py](https://github.com/psvnl/podb/blob/master/projectsdialog.py)<br/> |
+| Configuration wizard |  | [configwizard.py](https://github.com/psvnl/podb/blob/master/configwizard.py)<br/> |
+| Data models |  | [activepurchaseordermodel.py](https://github.com/psvnl/podb/blob/master/activepurchaseordermodel.py)<br/>[lineitemmodel.py](https://github.com/psvnl/podb/blob/master/lineitemmodel.py)<br/>[productmodel.py](https://github.com/psvnl/podb/blob/master/productmodel.py)<br/>[projectmodel.py](https://github.com/psvnl/podb/blob/master/projectmodel.py)<br/> |
 | SQL Alchemy specific |  |  |
-| Other |  |  |
+| PDF reports |  | [pdfreports.py](https://github.com/psvnl/podb/blob/master/pdfreports.py)<br/> |
+| Other |  | [conversions.py](https://github.com/psvnl/podb/blob/master/conversions.py)<br/>[customdelegates.py](https://github.com/psvnl/podb/blob/master/customdelegates.py)<br/>[datavalidation.py](https://github.com/psvnl/podb/blob/master/datavalidation.py)<br/>[dbaccess.py](https://github.com/psvnl/podb/blob/master/dbaccess.py)<br/>[dbfieldsizes.py](https://github.com/psvnl/podb/blob/master/dbfieldsizes.py)<br/>[messagebox.py](https://github.com/psvnl/podb/blob/master/messagebox.py)<br/> |
 
 # Configuration
 
