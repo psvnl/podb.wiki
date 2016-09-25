@@ -39,7 +39,7 @@ The user configuration settings are stored in the user_config table of the datab
 
 # Database structure
 
-The structure of the POdB database is illustrated in [Figure 1](#Figure 1).
+The structure of the POdB database is illustrated in [Figure 1](#figure-1).
 
 [[https://github.com/psvnl/podb/blob/master/doc/podb_tables.png]]
 #####Figure 1
