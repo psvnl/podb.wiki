@@ -1,4 +1,4 @@
-# Modules
+# Module overview
 
 [Table 1](#table-1) groups the modules of the POdB application into functional groups. These groups are discussed in the sections below.
 
