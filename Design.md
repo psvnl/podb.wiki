@@ -1,3 +1,36 @@
+# Configuration
+
+## Application configuration
+
+Application configuration refers to configuration settings that are expected never to change. 
+
+The settings are stored in a text file called settings.cfg, which is created when the configuration wizard is run. The settings.cfg file structure is as follows:
+
+```
+[Database]
+password = 
+port = 
+name = 
+host = 
+driver = 
+type = sqlite
+filename = my_purchase_orders.db
+username = 
+
+[Company]
+name = My Company Inc.
+
+[Purchase Order]
+number_prefix = MCI
+
+[Locale]
+tax_name = VAT
+currency_decimal_places = 2
+currency_symbol = R
+```
+
+## User configuration
+
 # Database structure
 
 The structure of the POdB database is illustrated in Figure 1.
