@@ -5,8 +5,7 @@ Table 1 groups the modules of the POdB application into functional groups. These
 #### Table 1
 | Group | Description | Modules |
 | ----- | ----------- | ------- |
-| Configuration | These modules manage the configuration of the POdB application, i.e., application settings. | [appconfig.py](https://github.com/psvnl/podb/blob/master/appconfig.py)
-[userconfigmodel.py](https://github.com/psvnl/podb/blob/master/userconfigmodel.py) |
+| Configuration | These modules manage the configuration of the POdB application, i.e., application settings. | [appconfig.py](https://github.com/psvnl/podb/blob/master/appconfig.py)<br/>[userconfigmodel.py](https://github.com/psvnl/podb/blob/master/userconfigmodel.py) |
 | Database structure | These modules define the structure of the database tables and the relationships between them. | [appconfig.py](https://github.com/psvnl/podb/blob/master/appconfig.py) |
 | Main window |  |  |
 | Dialogs |  |  |
