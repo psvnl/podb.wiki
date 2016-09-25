@@ -37,6 +37,10 @@ User configuration refers to configuration settings that may change from time to
 
 The user configuration settings are stored in the user_config table of the database, as illustrated in Figure 1. The user configuration may be changed by running the configuration wizard. If the settings are changed then a new entry is created in the user_config table. 
 
+[Figure 1]
+
+[Figure 1]: The figure
+
 # Database structure
 
 The structure of the POdB database is illustrated in Figure 1.
