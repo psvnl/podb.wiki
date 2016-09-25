@@ -3,8 +3,20 @@
 The structure of the POdB database is illustrated in Figure 1.
 
 [[https://github.com/psvnl/podb/blob/master/doc/podb_tables.png]]
-:**Figure 1**:
+**Figure 1**
 
 ## Notes on the database structure
 
-1. 
+1. Figure 1 indicates the modules in which the tables are defined, i.e.:
+* [[https://github.com/psvnl/podb/blob/master/userconfig.py]]
+
+2. The types of the table fields in Figure 1 are SQL Alchemy types and not the underlying database's types. Refer to the SQL Alchemy documentation to understand what database type SQL Alchemy will choose to use.
+
+3. All monetary values are represented as integers. The values are divided by a factor corresponding to the configured currency decimal places when they are read from the database. The values are multiplied by this factor when they are written to the database.
+
+4. All percentages, e.g., total_tax or discount, are represented as integers. The values are divided by 100 when they are read from the database. The values are multiplied by 100 when they are written to the database.
+
+5. The product table contains current_price and current_discount. These may be updated without affecting existing purchase orders because a purchase order's line item price and discount are stored in the purchase_order_product table.
+
+6. Each purchase order (row in the purchase_order table) references an entry in the user_config table. This allows data like the company address, telephone numbers, logos, tax rate, etc., to be changed without affecting existing purchase orders.
+
