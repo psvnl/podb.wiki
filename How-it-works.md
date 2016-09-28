@@ -46,7 +46,7 @@ currency_decimal_places = 2
 currency_symbol = R
 ```
 
-The application configuration is available to the application as global variables app_config and app_config_ok. These variables are created by importing the [appconfig.py](https://github.com/psvnl/podb/blob/master/appconfig.py) module. The [main.py](https://github.com/psvnl/podb/blob/master/main.py) module does this once, and then passes the app_config variable to the initializer of the MainWindow class, which in turn passes it to the initializers of other classes as required.
+The application configuration is available to the application as global variables ```app_config``` and ```app_config_ok```. These variables are created by importing the [```appconfig.py```](https://github.com/psvnl/podb/blob/master/appconfig.py) module. The [main.py](https://github.com/psvnl/podb/blob/master/main.py) module does this once, and then passes the app_config variable to the initializer of the MainWindow class, which in turn passes it to the initializers of other classes as required.
 
 ## User configuration
 
